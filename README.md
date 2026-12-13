@@ -28,8 +28,3 @@ Along with self-checking testbench that checks specific edge cases.
 | 110, 111 | unused | 0 |
 
 carry_flag only means something for ADD and SUB. The other ops leave it at 0.
-
-
-```
-
-The testbench prints a PASS/FAIL count at the end and dumps the waveform to `alu.vcd`.
